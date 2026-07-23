@@ -1,0 +1,16 @@
+# Cấu hình riêng của máy
+.vscode/
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Môi trường ảo
+venv/
+env/
+
+# Thông tin bí mật - TUYỆT ĐỐI không đẩy lên GitHub
+.env
+*.key
